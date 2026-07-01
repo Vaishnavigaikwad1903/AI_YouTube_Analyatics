@@ -1,0 +1,11 @@
+# streamlit
+# google-api-python-client
+# mysql-connector-python
+# pandas
+# numpy
+# plotly
+# scikit-learn
+# textblob
+# python-dotenv
+# matplotlib
+# seaborn
